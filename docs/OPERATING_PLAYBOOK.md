@@ -38,3 +38,9 @@ Qualified instructor leads; complete course proposals; approved courses; course-
 
 ## Approval gate
 No messages, posting, paid ads, price changes, or commitments to instructors without explicit approval.
+
+## Work-order and closure contract
+
+Each request must record one accountable owner, the audience or instructor scope, the source evidence, the intended draft artifact, and a stable task id. The owner must return the course facts checked, rights status, unknowns, acceptance criteria, and the next action. Acceptance requires the required course-page fields, evidence for claims, rights status, and a clearly labeled draft state.
+
+The owner cannot close the request alone. An independent reviewer marks each acceptance criterion `PASS`, `FAIL`, or `NOT TESTED`. Missing evidence is `NOT TESTED`, not a pass. The final status is `CLOSED`, `RETURN_FOR_CORRECTION`, `BLOCKED`, or `REJECTED`; a course brief or draft is not evidence that a course was published, sold, accredited, or delivered.
